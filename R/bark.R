@@ -1,0 +1,3 @@
+bark <- function() {
+  print("bark!")
+}
