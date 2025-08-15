@@ -8,8 +8,8 @@
 #' @export
 #'
 #' @examples
-total_animals <- function(number_1, number_2, type_of_animal) {
-  total <- number_1 + number_2
+total_animals <- function(8, 12, type_of_animal) {
+  total <- 8 + 12
   print(paste("there are", total, type_of_animal))
 }
 devtools::document()
